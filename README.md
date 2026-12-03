@@ -8,3 +8,4 @@
 2. use cross validation
 3. explore gridSearchCV
 4. observe and explain overfitting / underfitting
+5. Analyze feature selection or dimensionality reduction as an optional extension.
