@@ -1,3 +1,6 @@
+# SVM Classification
+## Using Support Vector Classifiers with linear, polynomial, and RBF kernels to do classification on both a synthetic dataset and the Wisconsin Breast Cancer dataset
+
 **reminder of notes to cover:**
 
 1. poly kernel perform suspicious, it classifies almost every data point as positive, and i think it has to do with the degree.
