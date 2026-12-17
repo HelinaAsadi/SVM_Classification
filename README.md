@@ -1,4 +1,5 @@
 # SVM Classification
+## README under construction
 ### Using Support Vector Classifiers with linear, polynomial, and RBF kernels to do classification on both a synthetic dataset and the Wisconsin Breast Cancer dataset
 
 This project consists of 2 phases:  
