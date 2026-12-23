@@ -14,6 +14,7 @@ Each phase consist of 4 main parts:
 <br>
 <br>
 <br>
+
 ### Phase 1; Synthetic data
 2-D Dataset created with sklearn's make_circles() function:
 <img width="1136" height="816" alt="Screenshot (1881)" src="https://github.com/user-attachments/assets/92057f62-8b5f-46c8-ab87-8697efddd4d8" />
