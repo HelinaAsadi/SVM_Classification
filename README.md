@@ -39,7 +39,8 @@ For the rbf kernel, we can see how too low values for gamma results in underfitt
 <img width="1536" height="964" alt="Screenshot (1890)" src="https://github.com/user-attachments/assets/3133b13c-5518-4550-a1fd-d8838325777e" />
 <br>
 And we also see how too high values for gamma results in overfitting(the model gets too biased):
-<img width="1572" height="1070" alt="Screenshot (1891)" src="https://github.com/user-attachments/assets/ca31b3bf-b26d-49e0-8f27-4c2a551fec23" />
+<img width="1572" height="971" alt="Screenshot (1891)" src="https://github.com/user-attachments/assets/25d1b434-6dd4-4aaa-9018-fb14d0bba9cf" />
+
 <br>
 <br>
 
