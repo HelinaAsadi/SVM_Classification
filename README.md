@@ -11,7 +11,9 @@ Each phase consist of 4 main parts:
 2. Training Models: Using sklearn to train 3 Support Vector Classifiers with linear, polynomial, and rbf kernels. Then making and saving predictions for the test set and visualizing decision boudaries by predictig for the grid and plotting predictions.
 3. Evaluation:
 4. Tuning hyperparameters:
-
+<br>
+<br>
+<br>
 ### Phase 1; Synthetic data
 2-D Dataset created with sklearn's make_circles() function:
 <img width="1136" height="816" alt="Screenshot (1881)" src="https://github.com/user-attachments/assets/92057f62-8b5f-46c8-ab87-8697efddd4d8" />
