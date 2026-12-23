@@ -17,12 +17,15 @@ Each phase consist of 4 main parts:
 2-D Dataset created with sklearn's make_circles() function:
 <img width="1136" height="816" alt="Screenshot (1881)" src="https://github.com/user-attachments/assets/92057f62-8b5f-46c8-ab87-8697efddd4d8" />
 <br>
+<br>
 Visualizing decision boundaries for the three classifiers after model training and making predictions for the test set:
 <img width="2256" height="558" alt="Screenshot (1882)" src="https://github.com/user-attachments/assets/4c18e8cf-4707-44d0-a65f-070e396b45cb" />
+<br>
 <br>
 Evualation metrics and confusion matrices:
 <img width="782" height="134" alt="Screenshot (1883)" src="https://github.com/user-attachments/assets/d9334ab0-dd00-4356-9993-50ee0632a097" />
 <img width="2051" height="593" alt="Screenshot (1884)" src="https://github.com/user-attachments/assets/03b1730f-5c14-4954-a12e-11f7d3c3eb7c" />
+<br>
 <br>
 **Important observation about the polynomial kernel**
 The default pair of degree ad coefficient, 3 and 0 respectively, performs poorly on this dataset; It classifies almost every data point as positive.
@@ -30,8 +33,13 @@ But great improvement is seen when degree is set to 2, or when coefficient is se
 <img width="1412" height="960" alt="Screenshot (1886)" src="https://github.com/user-attachments/assets/c41da107-b349-4044-9566-35f034fea35d" />
 <img width="1497" height="980" alt="Screenshot (1887)" src="https://github.com/user-attachments/assets/e6c3bf01-f092-49cd-95c3-29ff8e41661f" />
 <img width="1473" height="956" alt="Screenshot (1889)" src="https://github.com/user-attachments/assets/56409251-fcaf-4f25-a858-25254252cc73" />
-
-
+<br>
+<br>
+For the rbf kernel, we can see how too low values for gamma results in underfittng(the infulence of individual data points extends too far):
+<img width="1536" height="964" alt="Screenshot (1890)" src="https://github.com/user-attachments/assets/3133b13c-5518-4550-a1fd-d8838325777e" />
+<br>
+And we also see how too high values for gamma results in overfitting(the model gets too biased):
+<img width="1572" height="1070" alt="Screenshot (1891)" src="https://github.com/user-attachments/assets/ca31b3bf-b26d-49e0-8f27-4c2a551fec23" />
 <br>
 <br>
 
