@@ -1,6 +1,6 @@
 # SVM Classification
-## README under construction
-### Using Support Vector Classifiers with linear, polynomial, and RBF kernels to do classification on both a synthetic dataset and the Wisconsin Breast Cancer dataset
+<br>
+## Using Support Vector Classifiers with linear, polynomial, and RBF kernels to do classification on both a synthetic dataset and the Wisconsin Breast Cancer dataset
 
 This project consists of 2 phases:  
 * phase1; works on linearly inseparable synthetic data.  
@@ -13,7 +13,7 @@ Each phase consist of 4 main parts:
 4. Tuning hyperparameters: tweaking hyperparameters to experience with their effect and to find the best combo for polynomial and rbf kernel models. making functions to take input values as hyperparameters and then plotting the decision boundary(for the 2-D models), or using first two features to visualize classes and predictions(for the breast cancer dataset)
 <br>
 
-### Phase 1; Synthetic data
+## Phase 1; Synthetic data
 2-D Dataset created with sklearn's make_circles() function:
 <img width="1136" height="816" alt="Screenshot (1881)" src="https://github.com/user-attachments/assets/92057f62-8b5f-46c8-ab87-8697efddd4d8" />
 <br>
@@ -44,7 +44,7 @@ And we also see how too high values for gamma results in overfitting(the model g
 <br>
 <br>
 
-### Phase 2; Diagnostic Breast Cancer Dataset
+## Phase 2; Diagnostic Breast Cancer Dataset
 **In this dataset Benign cases are set to 1 and Malignant cases to 0.**
 Histograms of features demonstrate the presence of anomalies and also the need to normalize the data:
 <img width="2000" height="1071" alt="Screenshot (1899)" src="https://github.com/user-attachments/assets/22277aa1-b133-4ecd-9916-e6b01aea014d" />
