@@ -47,7 +47,8 @@ And we also see how too high values for gamma results in overfitting(the model g
 ### Phase 2; Diagnostic Breast Cancer Dataset
 **In this dataset Benign cases are set to 1 and Malignant cases to 0.**
 Histograms of features demonstrate the presence of anomalies and also the need to normalize the data:
-<img width="2036" height="1071" alt="Screenshot (1895)" src="https://github.com/user-attachments/assets/f0a439b4-7733-4898-824e-348b8146a53f" />
+<img width="2000" height="1071" alt="Screenshot (1899)" src="https://github.com/user-attachments/assets/22277aa1-b133-4ecd-9916-e6b01aea014d" />
+
 <br>
 <br>
 Evaluation metrics, confusion matrices, and their comparison for the classifiers:
@@ -55,19 +56,38 @@ Evaluation metrics, confusion matrices, and their comparison for the classifiers
 **To evaluate this criterion, the recall of malignant cases was also calculated, indicating the proportion of actual malignant cases that were correctly predicted.**
 **The polynomial model fails to meet this expectation, with a recall score of 0.76, compared to 0.97 for both the linear and RBF models. This issue is later mitigated through hyperparameter tuning.**
 <br>
+<br>
 <img width="1809" height="593" alt="Screenshot (1896)" src="https://github.com/user-attachments/assets/76e9f142-44a7-4b80-baf9-613c5ec00194" />
 <br>
+<br>
 <img width="2016" height="584" alt="Screenshot (1897)" src="https://github.com/user-attachments/assets/1f1e8b97-069d-4b02-95fe-590862af5cde" />
+<br>
 <br>
 <img width="1854" height="863" alt="Screenshot (1898)" src="https://github.com/user-attachments/assets/09c007bf-0644-4ab5-b33b-e070e25e21de" />
 <br>
 <br>
-
-
-
+**while tuning hyperparameters, a 2-D scatter plot is demonstrated using first 2 features from test set to visualize correct and false predictions for both benign and malignant cases.** <br>
+Best combination of hyper parameters for polynomial kernel:
+- C=20, gamma=scale, degree=0, coef=0
+- C=1, gamma=0.1, degree=0, coef=0
+- C=1, gamma=scale, degree=2, coef=1
+all achieved accuracy of 0.982<br>
+<br>
+**reducing false predictions of malignants to 1 case:**
+<img width="1369" height="1028" alt="Screenshot (1901)" src="https://github.com/user-attachments/assets/80111d45-b836-4f09-931e-0fc26d7130ce" />
+<br>
+<br>
+Best combos of hyperparameters for RBF classifier:
+the defaults perform the best: C=1 and gamma=scale or 0.01, with accuracy of 0.982:
+<img width="1379" height="1028" alt="Screenshot (1902)" src="https://github.com/user-attachments/assets/ce6bb318-57ca-47d1-8109-82a6c34f23f3" />
+<br>
+<br>
+<br>
+<br>
+<br>
 **to dos for later:**
-1. highlight and visualize support vectors and see if you can decrease the number while maintaining accuracy.
-2. use cross validation
-3. explore gridSearchCV
-4. observe and explain overfitting / underfitting
-5. Analyze feature selection or dimensionality reduction as an optional extension.
+[] highlight and visualize support vectors and see if you can decrease the number while maintaining accuracy.
+[] use cross validation
+[] explore gridSearchCV
+[] observe and explain overfitting / underfitting
+[] Analyze feature selection or dimensionality reduction as an optional extension.
