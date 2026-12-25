@@ -94,5 +94,5 @@ the defaults perform the best: C=1 and gamma=scale or 0.01, with accuracy of 0.9
 - [ ] highlight and visualize support vectors and see if you can decrease the number while maintaining accuracy.
 - [ ] use cross validation
 - [ ] explore gridSearchCV
-- [ ] observe and explain overfitting / underfitting
+- [x] observe and explain overfitting / underfitting
 - [ ] Analyze feature selection or dimensionality reduction as an optional extension.
