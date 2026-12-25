@@ -8,7 +8,7 @@ This project consists of 2 phases:
 
 Each phase consist of 4 main parts:
 1. Preprocessing: making a dataframe of the dataset, inspecting data, cheking for missing values and duplicate records, separating features from target classes, splitting to trai and test sets, normalizing wit Z-score
-2. Training Models: Using SVC class from sklearn.svm to train 3 Support Vector Classifiers with linear, polynomial, and rbf kernels(default hyperparameters). Then making predictions for the test set and visualizing decision boudaries by predictig for the grid and plotting predictions.
+2. Training Models: Using SVC class from sklearn.svm to train 3 Support Vector Classifiers with linear, polynomial, and rbf kernels(default hyperparameters). Then making predictions for the test set and visualizing decision boudaries by predictig for the grid and plotting predictions(only for the 2-D Dataset).
 3. Evaluation: Calculating precision, accuracy, recall, F1score, and confusion matrix for the 3 classifiers and making predictions.
 4. Tuning hyperparameters: tweaking hyperparameters to experience with their effect and to find the best combo for polynomial and rbf kernel models. making functions to take input values as hyperparameters and then plotting the decision boundary(for the 2-D models), or using first two features to visualize classes and predictions(for the breast cancer dataset)
 <br>
@@ -44,11 +44,26 @@ And we also see how too high values for gamma results in overfitting(the model g
 <br>
 <br>
 
-##notes to me:
+### Phase 2; Diagnostic Breast Cancer Dataset
+**In this dataset Benign cases are set to 1 and Malignant cases to 0.**
+Histograms of features demonstrate the presence of anomalies and also the need to normalize the data:
+<img width="2036" height="1071" alt="Screenshot (1895)" src="https://github.com/user-attachments/assets/f0a439b4-7733-4898-824e-348b8146a53f" />
+<br>
+<br>
+Evaluation metrics, confusion matrices, and their comparison for the classifiers:
+**Due to the nature of the dataset and the problem, extra attention must be paid to the models' performance when it comes to correctly predicting malignant cases (false negatives could have devastating consequences in real-world applications).**
+**To evaluate this criterion, the recall of malignant cases was also calculated, indicating the proportion of actual malignant cases that were correctly predicted.**
+**The polynomial model fails to meet this expectation, with a recall score of 0.76, compared to 0.97 for both the linear and RBF models. This issue is later mitigated through hyperparameter tuning.**
+<br>
+<img width="1809" height="593" alt="Screenshot (1896)" src="https://github.com/user-attachments/assets/76e9f142-44a7-4b80-baf9-613c5ec00194" />
+<br>
+<img width="2016" height="584" alt="Screenshot (1897)" src="https://github.com/user-attachments/assets/1f1e8b97-069d-4b02-95fe-590862af5cde" />
+<br>
+<img width="1854" height="863" alt="Screenshot (1898)" src="https://github.com/user-attachments/assets/09c007bf-0644-4ab5-b33b-e070e25e21de" />
+<br>
+<br>
 
-**reminder of notes to cover:**
 
-1. poly kernel perform suspicious, it classifies almost every data point as positive, and i think it has to do with the degree.
 
 **to dos for later:**
 1. highlight and visualize support vectors and see if you can decrease the number while maintaining accuracy.
