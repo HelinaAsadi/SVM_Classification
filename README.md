@@ -51,10 +51,12 @@ Histograms of features demonstrate the presence of anomalies and also the need t
 
 <br>
 <br>
+
 Evaluation metrics, confusion matrices, and their comparison for the classifiers:
 **Due to the nature of the dataset and the problem, extra attention must be paid to the models' performance when it comes to correctly predicting malignant cases (false negatives could have devastating consequences in real-world applications).**
 **To evaluate this criterion, the recall of malignant cases was also calculated, indicating the proportion of actual malignant cases that were correctly predicted.**
 **The polynomial model fails to meet this expectation, with a recall score of 0.76, compared to 0.97 for both the linear and RBF models. This issue is later mitigated through hyperparameter tuning.**
+
 <br>
 <br>
 <img width="1809" height="593" alt="Screenshot (1896)" src="https://github.com/user-attachments/assets/76e9f142-44a7-4b80-baf9-613c5ec00194" />
@@ -66,13 +68,16 @@ Evaluation metrics, confusion matrices, and their comparison for the classifiers
 <img width="1854" height="863" alt="Screenshot (1898)" src="https://github.com/user-attachments/assets/09c007bf-0644-4ab5-b33b-e070e25e21de" />
 <br>
 <br>
-**while tuning hyperparameters, a 2-D scatter plot is demonstrated using first 2 features from test set to visualize correct and false predictions for both benign and malignant cases.** <br>
+
+**while tuning hyperparameters, a 2-D scatter plot is demonstrated using first 2 features from test set to visualize correct and false predictions for both benign and malignant cases.**
+<br>
 Best combination of hyper parameters for polynomial kernel:
 - C=20, gamma=scale, degree=0, coef=0
 - C=1, gamma=0.1, degree=0, coef=0
 - C=1, gamma=scale, degree=2, coef=1
 all achieved accuracy of 0.982<br>
 <br>
+
 **reducing false predictions of malignants to 1 case:**
 <img width="1369" height="1028" alt="Screenshot (1901)" src="https://github.com/user-attachments/assets/80111d45-b836-4f09-931e-0fc26d7130ce" />
 <br>
@@ -86,8 +91,8 @@ the defaults perform the best: C=1 and gamma=scale or 0.01, with accuracy of 0.9
 <br>
 <br>
 **to dos for later:**
-[] highlight and visualize support vectors and see if you can decrease the number while maintaining accuracy.
-[] use cross validation
-[] explore gridSearchCV
-[] observe and explain overfitting / underfitting
-[] Analyze feature selection or dimensionality reduction as an optional extension.
+- [ ] highlight and visualize support vectors and see if you can decrease the number while maintaining accuracy.
+- [ ] use cross validation
+- [ ] explore gridSearchCV
+- [ ] observe and explain overfitting / underfitting
+- [ ] Analyze feature selection or dimensionality reduction as an optional extension.
